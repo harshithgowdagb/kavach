@@ -1,0 +1,8 @@
+{
+  "name": "Remix KavachAI",
+  "description": "A clean, browser-based scam checker for everyday users to analyze suspicious messages, links, phone numbers, and UPI requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
